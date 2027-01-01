@@ -1,0 +1,21 @@
+{
+ "id": "atom-to-universe",
+ "title": "Atom to Universe",
+ "slug": "atom-to-universe",
+ "order": 4,
+ "tagline": "Build upward from a single atom to the universe.",
+ "category": "Progression Universe",
+ "tags": [
+  "Incremental",
+  "Science",
+  "Educational"
+ ],
+ "version": "0.0.0",
+ "status": "planned",
+ "android_package": "com.baniantree.atomtouniverse",
+ "platforms": [],
+ "languages": [
+  "en"
+ ],
+ "accessibility": []
+}
