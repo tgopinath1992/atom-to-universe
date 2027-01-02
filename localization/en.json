@@ -1,4 +1,5 @@
 {
+ "hint.turn": "Drag to turn",
  "app.name": "Atom to Universe",
  "app.tagline": "Build upward from a single atom to the universe.",
  "tab.build": "Build",

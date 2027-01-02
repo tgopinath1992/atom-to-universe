@@ -44,6 +44,7 @@ func _save_game() -> Dictionary:
 func _make_stage() -> Control:
 	view = AtomStage.new()
 	view.game = game
+	view.font = heading
 	view.swept.connect(func(_v: float, _p: Vector2) -> void:
 		BT.audio.play("collect", 0.9 + minf(game.chain(), 24) * 0.03, 0.5)
 		BT.haptics.pulse(6))

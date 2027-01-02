@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.0 - 2027-01-02
+All twelve sizes are now real 3D objects, from a hydrogen atom to the universe. Your finger turns them and sweeps up particles at the same time.
+
 ## 0.2.0 - 2027-01-02
 Builds, gathers and zooms out by itself when you want, with 1×, 2× and 4× speed. New: bodies on their orbits, shooting stars, endless goals and a surprise to catch.
 
