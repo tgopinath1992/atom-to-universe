@@ -18,6 +18,9 @@ func _ready() -> void:
 	tab_icons = {"build": "scales/atom.webp", "boost": "scales/sun.webp", "journey": "scales/galaxy.webp", "more": "scales/earth.webp"}
 	save_name = "atom_to_universe"
 	save_version = AtomGame.SAVE_VERSION
+	lively = true
+	gift_icon = "scales/sun.webp"
+	goal_defs = [{"stat": "motes", "step": 15, "growth": 1.4}, {"stat": "built", "step": 5, "growth": 1.3}, {"stat": "scale", "step": 1, "top": 11}]
 	colors.merge({"paper": Color("dfe4f5"), "card": Color("fbfcff"), "ink": Color("191c3a"), "soft": Color("535a86"), "line": Color("bfc8e8"), "accent": Color("5a3fd0"), "good": Color("1f7a5c"), "night": Color("0b0a22")}, true)
 	for s in ["collect", "buy", "zoom", "good"]:
 		BT.audio.register(s, "res://audio/%s.wav" % s)
@@ -45,6 +48,28 @@ func _make_stage() -> Control:
 		BT.audio.play("collect", 0.9 + minf(game.chain(), 24) * 0.03, 0.5)
 		BT.haptics.pulse(6))
 	return view
+
+func _worth() -> float:
+	return maxf(game.rate(), game.mote_value())
+
+func _auto() -> void:
+	view.gather()
+	view.gather()
+	var coins := game.wallet.get_amount("coins")
+	# The newest thing first, until there are enough of it to zoom out.
+	var id: String = game.cfg.scales[game.at].id
+	if game.things.level(id) < int(game.cfg.need):
+		if game.things.next_cost(id) <= coins:
+			game.build(game.at)
+			return
+	for i in range(game.at, -1, -1):
+		if game.things.next_cost(game.cfg.scales[i].id) <= coins * 0.12:
+			game.build(i)
+			return
+	auto_buy(game.upgrades, 0.25)
+
+func _big() -> Callable:
+	return _do_zoom if game.can_zoom() and game.wallet.get_amount("coins") >= game.zoom_cost() else Callable()
 
 func _make_hud() -> void:
 	_money = dark_panel()
@@ -88,6 +113,7 @@ func _tick(delta: float) -> void:
 	game.tick(delta)
 
 func _update() -> void:
+	air.kind = "motes" if game.at < 5 else "stars"
 	_amount.text = BTNumber.short(game.wallet.get_amount("coins"))
 	_rate.text = BT.t("hud.rate", {"n": BTNumber.short(game.rate())})
 	_money.reset_size()

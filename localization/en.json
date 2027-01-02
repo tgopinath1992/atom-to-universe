@@ -94,5 +94,15 @@
  "scale.galaxy.fact": "Our galaxy holds at least 100 billion stars. The Sun takes about 230 million years to go around it once.",
  "scale.universe": "Observable universe",
  "scale.universe.size": "About 93 billion light years wide",
- "scale.universe.fact": "This is everything we can see, in every direction. Some of its light has been travelling for more than 13 billion years."
+ "scale.universe.fact": "This is everything we can see, in every direction. Some of its light has been travelling for more than 13 billion years.",
+ "auto.on": "Auto on",
+ "auto.off": "Auto off",
+ "auto.label": "Autopilot",
+ "speed.label": "Game speed",
+ "goal.take": "Collect",
+ "gift.got": "Lucky catch! +{n}",
+ "goal.buys": "Buy {n} upgrades",
+ "goal.motes": "Gather {n} lights",
+ "goal.built": "Build {n} things",
+ "goal.scale": "Zoom out {n} times"
 }

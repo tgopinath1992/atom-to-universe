@@ -1,29 +1,29 @@
 {
- "id": "atom-to-universe",
- "title": "Atom to Universe",
- "slug": "atom-to-universe",
- "order": 4,
- "tagline": "Build upward from a single atom to the universe.",
- "category": "Progression Universe",
- "tags": [
-  "Incremental",
-  "Science",
-  "Educational"
- ],
- "version": "0.1.0",
- "status": "vertical-slice",
- "android_package": "com.baniantree.atomtouniverse",
- "platforms": [
-  "Web",
-  "Android"
- ],
- "languages": [
-  "en"
- ],
- "accessibility": [
-  "Keyboard play",
-  "Less movement",
-  "High contrast",
-  "Larger text"
- ]
+  "id": "atom-to-universe",
+  "title": "Atom to Universe",
+  "slug": "atom-to-universe",
+  "order": 4,
+  "tagline": "Build upward from a single atom to the universe.",
+  "category": "Progression Universe",
+  "tags": [
+    "Incremental",
+    "Science",
+    "Educational"
+  ],
+  "version": "0.2.0",
+  "status": "vertical-slice",
+  "android_package": "com.baniantree.atomtouniverse",
+  "platforms": [
+    "Web",
+    "Android"
+  ],
+  "languages": [
+    "en"
+  ],
+  "accessibility": [
+    "Keyboard play",
+    "Less movement",
+    "High contrast",
+    "Larger text"
+  ]
 }
