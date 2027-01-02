@@ -1,10 +1,21 @@
-# Implementation status
+# Status: 0.1.0, small playable version
 
-**Planned. Nothing is playable yet.** This is number 4 of 15 in the development order.
+## In the game
+Sweep the glowing particles around one object, build ten of it, then zoom out to the next size: 12 scales from a hydrogen atom to the observable universe, each with its real size and a true fact. Reaching the end opens a new Big Bang that makes the next universe three times as strong.
 
-| Area | State |
-|---|---|
-| Repository, checks, engine pin | Done |
-| Game design | First outline in `documentation/design.md` |
-| Gameplay, art, sound | Not started |
-| Android, web and iOS builds | Not started |
+It also has achievements, settings, saving on the device, original sounds, and layouts for upright phones and wide screens.
+
+## Checked
+- A steady player in the automatic test reaches the universe in about 42 minutes, with no wait longer than 9 minutes between scales.
+- Rules, saving, broken saves, every tab and every pop-up are tested on each push.
+
+## Not done
+- Not yet tried on a real phone.
+- English only.
+- No ads, purchases or online services.
+
+## Ideas for later
+- More than 12 scales and a choice of path
+- Missions and events
+- Tamil and other languages
+- Sizes and facts checked by a science teacher

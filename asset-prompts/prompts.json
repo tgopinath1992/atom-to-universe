@@ -4,6 +4,11 @@
    "size": "1536x1024",
    "transparent": false,
    "prompt": "Create an image, landscape 3:2 (1536x1024). Key art for a game called Atom to Universe: one huge glowing atom in the centre with bright electron orbits; the orbits spiral outward and turn step by step into a water molecule, a living cell, a green leaf, a blue planet, a golden star and a vast spiral galaxy that fills the background. Main subject centred, with spare room at left and right. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, warm key light from upper left, cool rim light, crisp silhouettes, saturated but natural colours. No people, no hands, no text, no letters, no logos, no watermark."
+  },
+  "atom-sheet": {
+   "size": "1536x1024",
+   "transparent": true,
+   "prompt": "Create an image, landscape 1536x1024, fully transparent background. A game sprite sheet: exactly 12 separate objects in a strict grid of 4 columns and 3 rows, each centred in its cell, same visual size, clear empty space between them, nothing touching. Row 1: a hydrogen atom (one glowing red proton, one blue electron on a golden orbit); a water molecule (one red ball, two white balls); a DNA double helix standing upright; a red blood cell. Row 2: a cute tardigrade; a bright orange butterfly; a blue whale; a snowy mountain peak like Everest on a small rock base. Row 3: planet Earth; the Sun with a soft glow; a spiral galaxy; a round bubble holding a web of countless galaxies. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, warm key light from upper left, cool rim light, crisp silhouettes, saturated but natural colours. No people, no text, no letters, no numbers, no grid lines, no watermark."
   }
  }
 }

@@ -1,0 +1,174 @@
+{
+ "offline_cap_hours": 8,
+ "need": 10,
+ "growth": 1.16,
+ "mote_share": 0.09,
+ "spawn": 2.4,
+ "bang_power": 3.0,
+ "scales": [
+  {
+   "id": "atom",
+   "size_m": 1e-10,
+   "cost": 12,
+   "output": 0.35,
+   "low": "1a1440",
+   "high": "4a2a8a"
+  },
+  {
+   "id": "water",
+   "size_m": 2.8e-10,
+   "cost": 101,
+   "output": 2.065,
+   "low": "10285a",
+   "high": "2f7fc4"
+  },
+  {
+   "id": "dna",
+   "size_m": 2e-09,
+   "cost": 847,
+   "output": 12.18,
+   "low": "1d1b52",
+   "high": "7a3f9e"
+  },
+  {
+   "id": "cell",
+   "size_m": 8e-06,
+   "cost": 7112,
+   "output": 71.88,
+   "low": "4a0f22",
+   "high": "b5364a"
+  },
+  {
+   "id": "tardigrade",
+   "size_m": 0.0005,
+   "cost": 59745,
+   "output": 424.1,
+   "low": "123d33",
+   "high": "4f9a63"
+  },
+  {
+   "id": "butterfly",
+   "size_m": 0.1,
+   "cost": 501854,
+   "output": 2502.0,
+   "low": "2b6b8f",
+   "high": "a7d47a"
+  },
+  {
+   "id": "whale",
+   "size_m": 30.0,
+   "cost": 4215576,
+   "output": 14760.0,
+   "low": "052a4a",
+   "high": "1f86b5"
+  },
+  {
+   "id": "everest",
+   "size_m": 8849.0,
+   "cost": 35410842,
+   "output": 87100.0,
+   "low": "2f4f86",
+   "high": "b9d3ee"
+  },
+  {
+   "id": "earth",
+   "size_m": 12742000.0,
+   "cost": 297451069,
+   "output": 513900.0,
+   "low": "050a24",
+   "high": "1c3f7a"
+  },
+  {
+   "id": "sun",
+   "size_m": 1390000000.0,
+   "cost": 2498588982,
+   "output": 3032000.0,
+   "low": "1c0a12",
+   "high": "8a3a12"
+  },
+  {
+   "id": "galaxy",
+   "size_m": 9.5e+20,
+   "cost": 20988147452,
+   "output": 17890000.0,
+   "low": "0a0620",
+   "high": "43247a"
+  },
+  {
+   "id": "universe",
+   "size_m": 8.8e+26,
+   "cost": 176300438596,
+   "output": 105500000.0,
+   "low": "04030f",
+   "high": "2a1f63"
+  }
+ ],
+ "upgrades": [
+  {
+   "id": "reach",
+   "base_cost": 60,
+   "growth": 6.0,
+   "max_level": 6
+  },
+  {
+   "id": "value",
+   "base_cost": 90,
+   "growth": 4.6,
+   "max_level": 25
+  },
+  {
+   "id": "flow",
+   "base_cost": 150,
+   "growth": 7.0,
+   "max_level": 8
+  },
+  {
+   "id": "gravity",
+   "base_cost": 900,
+   "growth": 9.0,
+   "max_level": 8
+  }
+ ],
+ "achievements": [
+  {
+   "id": "motes",
+   "stat": "motes",
+   "goal": 250
+  },
+  {
+   "id": "chain",
+   "stat": "chain",
+   "goal": 30
+  },
+  {
+   "id": "life",
+   "stat": "scale",
+   "goal": 4
+  },
+  {
+   "id": "planet",
+   "stat": "scale",
+   "goal": 8
+  },
+  {
+   "id": "universe",
+   "stat": "scale",
+   "goal": 11
+  },
+  {
+   "id": "builder",
+   "stat": "built",
+   "goal": 200
+  },
+  {
+   "id": "bang",
+   "stat": "bangs",
+   "goal": 1
+  },
+  {
+   "id": "bangs",
+   "stat": "bangs",
+   "goal": 3
+  }
+ ]
+}
