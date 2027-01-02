@@ -15,10 +15,12 @@ func _ready() -> void:
 	main.game.at = 11
 	main.game.things.levels["universe"] = 10
 	main._ask_bang()
-	# The autopilot, a surprise, goals, and the speed.
+	# Played by hand for a while, a surprise, goals, and the speed.
 	main._queue.clear()
 	main.close_popup()
 	for i in 500:
+		if i % 4 == 0:
+			play(main)
 		main._process(0.1)
 		main.view._process(0.1)
 		main.air._process(0.1)
@@ -41,7 +43,6 @@ func _ready() -> void:
 	main._update_strip()
 	main.set_speed(4)
 	main.set_speed(1)
-	main.auto = false
 	BT.settings.set_value("reduced_motion", true)
 	await get_tree().process_frame
 	await get_tree().process_frame
@@ -63,3 +64,24 @@ func _ready() -> void:
 	ok = ok and main.list.get_child_count() > 4
 	print("SMOKE ", "ok" if ok else "FAILED")
 	get_tree().quit(0 if ok else 1)
+
+## A steady player: one small step at a time, only things a player can do.
+func play(main: BTShell) -> void:
+	main._key(KEY_SPACE)
+	for i in range(main.game.at, -1, -1):
+		if main.game.things.next_cost(main.game.cfg.scales[i].id) <= main.game.wallet.get_amount("coins") * 0.12 and main.game.build(i):
+			break
+	buy(main, main.game.upgrades, 0.25)
+	if main.game.can_zoom():
+		main._do_zoom()
+	if main.goals.is_done():
+		main.take_goal()
+
+## Buys the cheapest upgrade, as a player would, when it costs at most this share of the purse.
+func buy(main: BTShell, levels: BTLevels, share: float) -> void:
+	var best := ""
+	for id in levels.defs:
+		if not levels.is_maxed(id) and (best == "" or levels.next_cost(id) < levels.next_cost(best)):
+			best = id
+	if best != "" and levels.next_cost(best) <= main.game.wallet.get_amount("coins") * share and levels.buy(best, main.game.wallet):
+		main.game.stats.add("buys")

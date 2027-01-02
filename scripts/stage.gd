@@ -206,7 +206,7 @@ func _space(real: float, calm: float) -> void:
 
 # ---- particles ----
 func _add_mote() -> void:
-	var m := {"r": randf_range(2.35, 3.35), "angle": randf() * TAU, "speed": randf_range(0.15, 0.45) * (1 if randf() < 0.5 else -1), "tilt": Basis(Vector3.BACK, randf_range(-1.2, 1.2)) * Basis(Vector3.RIGHT, randf_range(-1.2, 1.2)), "life": 0.0, "taken": false, "auto": false, "hue": randf()}
+	var m := {"r": randf_range(2.35, 3.35), "angle": randf() * TAU, "speed": randf_range(0.15, 0.45) * (1 if randf() < 0.5 else -1), "tilt": Basis(Vector3.BACK, randf_range(-1.2, 1.2)) * Basis(Vector3.RIGHT, randf_range(-1.2, 1.2)), "life": 0.0, "taken": false, "pulled": false, "hue": randf()}
 	_place(m)
 	motes.append(m)
 
@@ -228,7 +228,7 @@ func _motes(real: float) -> void:
 		_pull -= 1.0
 		if not motes.is_empty():
 			motes[0].taken = true
-			motes[0].auto = true
+			motes[0].pulled = true
 			motes.push_back(motes.pop_front())
 	var left := []
 	for m in motes:
@@ -237,7 +237,7 @@ func _motes(real: float) -> void:
 			m.at = m.at.lerp(Vector3.ZERO, 1.0 - exp(-real * 8.0))
 			m.pos = spot(m.at)
 			if m.at.length() < 0.9:
-				if m.auto:
+				if m.pulled:
 					game.collect(false)
 				continue
 		else:
@@ -258,19 +258,6 @@ func sweep(p: Vector2) -> void:
 			_ring = 1.0
 			burst(m.at, Color(1.0, 0.93, 0.65), 6, 1.6, 0.0)
 			swept.emit(game.collect(), m.pos)
-
-## The autopilot takes one light. Chains are only for your own hand.
-func gather() -> void:
-	for m in motes:
-		if not m.taken:
-			m.taken = true
-			_ring = 1.0
-			burst(m.at, Color(1.0, 0.93, 0.65), 5, 1.4, 0.0)
-			# Steady hands count double, a good chain of your own counts more.
-			game.collect(false)
-			game.collect(false)
-			game.stats.add("motes")
-			return
 
 ## Keyboard play: gather the three nearest the centre.
 func sweep_nearest(most := 3) -> void:
