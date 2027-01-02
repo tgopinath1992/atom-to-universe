@@ -53,25 +53,6 @@ func _make_stage() -> Control:
 func _worth() -> float:
 	return maxf(game.rate(), game.mote_value())
 
-func _auto() -> void:
-	view.gather()
-	view.gather()
-	var coins := game.wallet.get_amount("coins")
-	# The newest thing first, until there are enough of it to zoom out.
-	var id: String = game.cfg.scales[game.at].id
-	if game.things.level(id) < int(game.cfg.need):
-		if game.things.next_cost(id) <= coins:
-			game.build(game.at)
-			return
-	for i in range(game.at, -1, -1):
-		if game.things.next_cost(game.cfg.scales[i].id) <= coins * 0.12:
-			game.build(i)
-			return
-	auto_buy(game.upgrades, 0.25)
-
-func _big() -> Callable:
-	return _do_zoom if game.can_zoom() and game.wallet.get_amount("coins") >= game.zoom_cost() else Callable()
-
 func _make_hud() -> void:
 	_money = dark_panel()
 	hud.add_child(_money)
