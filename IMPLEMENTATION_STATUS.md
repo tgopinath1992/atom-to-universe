@@ -1,4 +1,4 @@
-# Status: 0.3.0, small playable version
+# Status: 0.3.1, small playable version
 
 ## New in 0.2.0
 Builds, gathers and zooms out by itself when you want, with 1×, 2× and 4× speed. New: bodies on their orbits, shooting stars, endless goals and a surprise to catch.

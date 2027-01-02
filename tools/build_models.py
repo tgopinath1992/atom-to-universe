@@ -101,4 +101,7 @@ m = free('orb', 0); m.ball(.1, (0, 0, 0), '#c8f0ff', mat=GLOW, n=2)
 m = free('mote', 0); m.ball(.09, (0, 0, 0), '#ffffff', mat=GLOW, n=2); [m.cyl(.03, .22, (0, 0, 0), '#ffffff', top=.002, n=5, bevel=0, r=r, mat=GLOW) for r in ((0, 0, 0), (180, 0, 0), (0, 0, 90), (0, 0, -90), (90, 0, 0), (-90, 0, 0))]
 m = free('bubble', 0); m.ball(.12, (0, 0, 0), '#bfeaff', mat=SHINY, n=2); m.ball(.03, (.04, .05, .09), '#ffffff', mat=GLOW, n=1)
 m = free('halo', 0); m.ring(1.0, .02, (0, 0, 0), '#ffffff', r=(90, 0, 0), n=56, m=5, mat=GLOW)
+# ---- the explorer who comes along through all sizes ----
+def bell(m): m.ring(.24, .03, (0, 1.03, 0), '#ffc83a', r=(90, 0, 0), n=20); m.box((.3, .4, .16), (0, .52, -.24), '#dfe6f0', bevel=.06)
+human('explorer', '#c98a5a', '#2a1a14', '#ffffff', '#ffffff', 'bun', hat='visor', hatc='#8fe8ff', hold=bell, shoes='#ffc83a')
 save(HERE + '/../assets/models.bin')

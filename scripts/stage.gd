@@ -78,6 +78,7 @@ func _scene(real: float) -> void:
 		_paint_sky(_move)
 	_space(real, calm)
 	_motes(real)
+	_explorer(calm)
 	var k := 1.0 - pow(1.0 - _move, 3.0)
 	_shell.visible = _shown == 11 or (_past == 11 and _move < 1.0)
 	if _move < 1.0 and _past >= 0:
@@ -174,11 +175,18 @@ func _helpers(calm: float) -> void:
 		var p := b * Vector3(sin(a), 0, cos(a)) * (2.75 + 0.14 * (i % 3))
 		put(what, p, a + (PI * 0.5 if i % 2 else -PI * 0.5), big, Color(_clock * 5.0 + i, calm, 0.0, 0))
 
+## A small explorer in a space suit floats beside everything you see.
+func _explorer(calm: float) -> void:
+	var t := _clock * calm
+	var at := cam.basis.x * (-2.05 + 0.12 * sin(t * 0.5)) + cam.basis.y * (-1.75 + 0.14 * sin(t * 0.9)) + cam.basis.z * 1.4
+	var b := cam.basis * Basis(Vector3.BACK, 0.16 * sin(t * 0.7)) * Basis(Vector3.UP, 0.5 + 0.3 * sin(t * 0.4))
+	put_t("explorer", Transform3D(b.scaled_local(Vector3.ONE * 0.62), at), Color(t * 2.0, 0.35 * calm, 0.06, 0))
+
 ## Dust far away that moves past as the view turns, and a shooting star now and then.
 func _space(real: float, calm: float) -> void:
 	var k := 1.0 + (1.0 - _move) * 1.6
-	for i in 70:
-		var y := 1.0 - (i + 0.5) / 35.0
+	for i in 36:
+		var y := 1.0 - (i + 0.5) / 18.0
 		var q := sqrt(maxf(0.0, 1.0 - y * y))
 		var p := Vector3(sin(i * 2.4) * q, y, cos(i * 2.4) * q) * (4.2 + 1.1 * (i % 5)) * k
 		if (p - target).dot(cam.basis.z) < 4.5:

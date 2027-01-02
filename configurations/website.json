@@ -20,22 +20,22 @@
   "screenshots": [
     {
       "src": "/games/atom-to-universe/screen-desktop.jpg",
-      "alt": "A blue whale among yellow fish and glowing particles",
+      "alt": "A blue whale among yellow fish, with a small explorer in a white suit beside it",
       "kind": "desktop"
     },
     {
       "src": "/games/atom-to-universe/screen-desktop-2.jpg",
-      "alt": "A spiral galaxy of coloured stars",
+      "alt": "A spiral galaxy of coloured stars with the small explorer",
       "kind": "desktop"
     },
     {
       "src": "/games/atom-to-universe/screen-phone.jpg",
-      "alt": "A blue whale among yellow fish and glowing particles, on a phone",
+      "alt": "A blue whale among yellow fish, with a small explorer in a white suit beside it, on a phone",
       "kind": "phone"
     },
     {
       "src": "/games/atom-to-universe/screen-phone-2.jpg",
-      "alt": "A spiral galaxy of coloured stars, on a phone",
+      "alt": "A spiral galaxy of coloured stars with the small explorer, on a phone",
       "kind": "phone"
     }
   ],
@@ -44,7 +44,7 @@
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/atom-to-universe",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -85,6 +85,7 @@
   "privacyUrl": "/privacy",
   "releaseDate": "2027-01-02",
   "releaseNotes": [
+    "A small explorer in a space suit now floats along through all twelve sizes. The space around is calmer.",
     "All twelve sizes are now real 3D objects, from a hydrogen atom to the universe. Your finger turns them and sweeps up particles at the same time.",
     "Builds, gathers and zooms out by itself when you want, with 1×, 2× and 4× speed. New: bodies on their orbits, shooting stars, endless goals and a surprise to catch.",
     "First playable version, small on purpose."

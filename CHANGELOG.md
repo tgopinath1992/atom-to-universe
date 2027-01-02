@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.1 - 2027-01-02
+A small explorer in a space suit now floats along through all twelve sizes. The space around is calmer.
+
 ## 0.3.0 - 2027-01-02
 All twelve sizes are now real 3D objects, from a hydrogen atom to the universe. Your finger turns them and sweeps up particles at the same time.
 
