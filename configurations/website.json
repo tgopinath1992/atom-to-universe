@@ -3,8 +3,8 @@
   "slug": "atom-to-universe",
   "name": "Atom to Universe",
   "tagline": "Build upward from a single atom to the universe.",
-  "description": "Build upward from a single atom to the universe. One unbroken zoom out, with real sizes at every step.",
-  "overview": "Atom to Universe is a planned game in the Progression Universe. Collect particles, combine them into the next larger thing, and automate each step. You climb step by step: atom, molecule, cell, living things, planet, star, galaxy, universe. What makes it different: one unbroken zoom out, with real sizes at every step. The game has not been built yet, so there is nothing to play or download, and details may change.",
+  "description": "Sweep up particles, build ten of each thing, and zoom out through 12 real scales, from a hydrogen atom to the whole observable universe.",
+  "overview": "Start with one hydrogen atom, a tenth of a nanometre wide. Sweep your finger through the glowing particles, build more atoms, and when you own ten the view pulls back to the next size up: a water molecule, DNA, a red blood cell, a tardigrade, a butterfly, a blue whale, Mount Everest, the Earth, the Sun, the Milky Way and finally everything we can see. Each step shows how big it really is, how many times bigger than the last one, and a short true fact. Gravity and everything you have built keep gathering particles while you are away. At the end, begin a new Big Bang and do it again with three times the strength. This is an early, small version in English. It runs in the browser and has not been tested on many phones yet.",
   "category": "Progression Universe",
   "alsoIn": [
     "Kids & Educational",
@@ -17,13 +17,34 @@
     "progression"
   ],
   "coverImage": "/games/atom-to-universe/card.jpg",
-  "screenshots": [],
+  "screenshots": [
+    {
+      "src": "/games/atom-to-universe/screen-desktop.jpg",
+      "alt": "A blue whale with glowing particles around it, and the list of things to build",
+      "kind": "desktop"
+    },
+    {
+      "src": "/games/atom-to-universe/screen-desktop-2.jpg",
+      "alt": "The Earth, with the boosts list open",
+      "kind": "desktop"
+    },
+    {
+      "src": "/games/atom-to-universe/screen-phone.jpg",
+      "alt": "A blue whale with glowing particles around it, and the list of things to build, on a phone",
+      "kind": "phone"
+    },
+    {
+      "src": "/games/atom-to-universe/screen-phone-2.jpg",
+      "alt": "The Earth, with the boosts list open, on a phone",
+      "kind": "phone"
+    }
+  ],
   "trailerUrl": null,
-  "gameUrl": null,
+  "gameUrl": "https://atom-to-universe-web.vercel.app",
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/atom-to-universe",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -33,7 +54,7 @@
   "difficulty": "Easy",
   "difficultyLevels": [],
   "featured": false,
-  "status": "coming-soon",
+  "status": "beta",
   "forKids": true,
   "ageRange": "8+",
   "devices": [
@@ -43,15 +64,31 @@
     "Desktop"
   ],
   "features": [
-    "One unbroken zoom from atom to universe",
-    "Real sizes at every step",
-    "Combine small things into larger ones",
-    "Each step can be automated"
+    "12 real scales with true sizes and facts",
+    "A smooth zoom out at every step",
+    "Sweep particles in chains for bigger rewards",
+    "Earns while you are away",
+    "A new Big Bang for a stronger second universe",
+    "Saves on your device, with no login"
   ],
   "howToPlay": [
-    "Collect particles, combine them into the next larger thing, and automate each step.",
-    "Atom, molecule, cell, living things, planet, star, galaxy, universe.",
-    "One unbroken zoom out, with real sizes at every step."
+    "Move your finger or mouse through the glowing particles. Longer chains pay more.",
+    "Spend particles on more of the same thing. Each one makes particles by itself.",
+    "Own ten of the newest thing, then press Zoom out.",
+    "Use Boost for a wider sweep, richer particles and gravity."
   ],
-  "accent": "#6C8CFF"
+  "accent": "#6C8CFF",
+  "iconImage": "/games/atom-to-universe/icon.jpg",
+  "supportUrl": "https://github.com/tgopinath1992/atom-to-universe/issues/new/choose",
+  "privacyUrl": "/privacy",
+  "releaseDate": "2027-01-02",
+  "releaseNotes": [
+    "First playable version, small on purpose."
+  ],
+  "accessibility": [
+    "Keyboard play",
+    "Less movement",
+    "High contrast",
+    "Larger text"
+  ]
 }
