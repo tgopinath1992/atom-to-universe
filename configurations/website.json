@@ -1,0 +1,57 @@
+{
+  "id": "p04",
+  "slug": "atom-to-universe",
+  "name": "Atom to Universe",
+  "tagline": "Build upward from a single atom to the universe.",
+  "description": "Build upward from a single atom to the universe. One unbroken zoom out, with real sizes at every step.",
+  "overview": "Atom to Universe is a planned game in the Progression Universe. Collect particles, combine them into the next larger thing, and automate each step. You climb step by step: atom, molecule, cell, living things, planet, star, galaxy, universe. What makes it different: one unbroken zoom out, with real sizes at every step. The game has not been built yet, so there is nothing to play or download, and details may change.",
+  "category": "Progression Universe",
+  "alsoIn": [
+    "Kids & Educational",
+    "Simulation"
+  ],
+  "tags": [
+    "incremental",
+    "science",
+    "educational",
+    "progression"
+  ],
+  "coverImage": "/games/atom-to-universe/card.jpg",
+  "screenshots": [],
+  "trailerUrl": null,
+  "gameUrl": null,
+  "googlePlayUrl": null,
+  "appStoreUrl": null,
+  "sourceUrl": "https://github.com/tgopinath1992/atom-to-universe",
+  "version": "0.0.0",
+  "updatedDate": "2027-01-02",
+  "playerMode": [
+    "single"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 1,
+  "difficulty": "Easy",
+  "difficultyLevels": [],
+  "featured": false,
+  "status": "coming-soon",
+  "forKids": true,
+  "ageRange": "8+",
+  "devices": [
+    "Web",
+    "Mobile web",
+    "Tablet",
+    "Desktop"
+  ],
+  "features": [
+    "One unbroken zoom from atom to universe",
+    "Real sizes at every step",
+    "Combine small things into larger ones",
+    "Each step can be automated"
+  ],
+  "howToPlay": [
+    "Collect particles, combine them into the next larger thing, and automate each step.",
+    "Atom, molecule, cell, living things, planet, star, galaxy, universe.",
+    "One unbroken zoom out, with real sizes at every step."
+  ],
+  "accent": "#6C8CFF"
+}
