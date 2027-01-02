@@ -4,7 +4,7 @@
   "name": "Atom to Universe",
   "tagline": "Build upward from a single atom to the universe.",
   "description": "Sweep up particles, build ten of each thing, and zoom out through 12 real scales, from a hydrogen atom to the whole observable universe.",
-  "overview": "Start with one hydrogen atom, a tenth of a nanometre wide. Sweep your finger through the glowing particles, build more atoms, and when you own ten the view pulls back to the next size up: a water molecule, DNA, a red blood cell, a tardigrade, a butterfly, a blue whale, Mount Everest, the Earth, the Sun, the Milky Way and finally everything we can see. Each step shows how big it really is, how many times bigger than the last one, and a short true fact. Gravity and everything you have built keep gathering particles while you are away. At the end, begin a new Big Bang and do it again with three times the strength. This is an early, small version in English. It runs in the browser and has not been tested on many phones yet.",
+  "overview": "Start with one hydrogen atom, a tenth of a nanometre wide. Sweep your finger through the glowing particles, build more atoms, and when you own ten the view pulls back to the next size up: a water molecule, DNA, a red blood cell, a tardigrade, a butterfly, a blue whale, Mount Everest, the Earth, the Sun, the Milky Way and finally everything we can see. Each step shows how big it really is, how many times bigger than the last one, and a short true fact. Gravity and everything you have built keep gathering particles while you are away. At the end, begin a new Big Bang and do it again with three times the strength. It runs in the browser and has not been tested on many phones yet. It runs in the browser and has not been tested on many phones yet.",
   "category": "Progression Universe",
   "alsoIn": [
     "Kids & Educational",
@@ -54,7 +54,7 @@
   "difficulty": "Easy",
   "difficultyLevels": [],
   "featured": false,
-  "status": "beta",
+  "status": "live",
   "forKids": true,
   "ageRange": "8+",
   "devices": [
